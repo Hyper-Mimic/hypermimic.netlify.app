@@ -108,11 +108,17 @@
           <h3 data-l10n="f4Title">可自定义主题的编辑器</h3>
           <p data-l10n="f4Desc">插件提供了多达20个设置项和11种预设，供你自由定制编辑器主题。</p>
         </div>
-        <div class="feature-card" data-delay=200">
+        <div class="feature-card" data-delay="200">
           <div class="glow-line"></div>
           <img alt="packager" class="icon" src="assets/feat-packager.svg" width="50">
           <h3 data-l10n="f5Title">一键打包</h3>
-          <p data-l10n="f5Desc">打包为 HTML、可执行文件或跨平台应用，方便分享和分发</p>
+          <p data-l10n="f5Desc">打包为 HTML、可执行文件或跨平台应用，方便分享和分发。</p>
+        </div>
+        <div class="feature-card" data-delay="250">
+          <div class="glow-line"></div>
+          <img alt="advanced" class="icon" src="assets/feat-advanced.svg" width="50">
+          <h3 data-l10n="f6Title">更好的高级设置</h3>
+          <p data-l10n="f6Desc">提供更好的功能，提升用户体验。</p>
         </div>
       </div>
     </section>
@@ -198,7 +204,7 @@
           featuresTitle: '让创作更高效',
           featuresDesc: 'HyperMimic 为 Scratch 创作者量身打造，提供更快的速度、更强大的工具',
           f1Title: '极致速度',
-          f1Desc: '将作品编译为 JavaScript，运行速度比 Scratch 快 10–100 倍。',
+          f1Desc: '将作品编译为 JavaScript，运行速度比 Scratch 快 10–100 倍；打开作品的速度大幅提升（需要在高级设置开启）。',
           f2Title: '丰富的插件',
           f2Desc: '新添加11款插件，只为更高效地编程。',
           f3Title: '作品分析器',
@@ -207,6 +213,8 @@
           f4Desc: '“自定义编辑器主题”插件内提供了多达20个设置项和11种预设，供你自由定制编辑器主题。',
           f5Title: '一键打包',
           f5Desc: '打包为 HTML、可执行文件或跨平台应用，方便分享和分发。',
+          f6Title: '更好的高级设置',
+          f6Desc: '提供更好的功能，提升用户体验。',
           installLabel: '✦ 下载 ✦',
           installTitle: '跨平台支持',
           installDesc: '支持 Windows、macOS 和 Linux，随时随地开始创作',
@@ -262,7 +270,7 @@
           featuresTitle: 'Create More Efficiently',
           featuresDesc: 'HyperMimic is built for Scratch creators, offering faster speed and more powerful tools.',
           f1Title: 'Blazing Speed',
-          f1Desc: 'Compiles projects to JavaScript, runs 10–100x faster than Scratch.',
+          f1Desc: 'Compiles projects to JavaScript, runs 10–100x faster than Scratch. Opening projects is also significantly faster (requires enabling in advanced settings).',
           f2Title: 'Rich Addons',
           f2Desc: '11 new addons have been added for more efficient coding.',
           f3Title: 'Project Analyzer',
@@ -271,6 +279,8 @@
           f4Desc: '"Custom editor theme" addon offers up to 20 settings and 11 presets, allowing you to freely customize the editor theme.',
           f5Title: 'One-click Packager',
           f5Desc: 'Package as HTML, executables, or cross-platform apps for easy sharing.',
+          f6Title: 'Enhanced Advanced Settings',
+          f6Desc: 'Provides better features to enhance user experience.',
           installLabel: '✦ Download ✦',
           installTitle: 'Cross-Platform',
           installDesc: 'Supports Windows, macOS, and Linux. Start creating anywhere.',
@@ -434,7 +444,7 @@
 
       function renderModal(os) {
         currentOS = os;
-        const version = "1.2.0";
+        const version = "1.2.1-beta"; // 默认版本
         currentVersion = version;
         const t = translations[currentLang] || translations['zh-cn'];
         const files = buildFilesForVersion(os, version);
