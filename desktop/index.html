@@ -343,31 +343,31 @@
       // ===== 下载文件模板 =====
       const downloadFileTemplates = {
         windows: [
-          { file: 'HyperMimic-Setup-{version}-x64.exe', descKey: 'desc_x64', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-Setup-{version}-x64.exe' },
-          { file: 'HyperMimic-Setup-{version}-ia32.exe', descKey: 'desc_ia32', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-Setup-{version}-ia32.exe' },
-          { file: 'HyperMimic-Portable-{version}.x64.exe', descKey: 'desc_portable', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-Portable-{version}.x64.exe' },
-          { file: 'HyperMimic-Setup-{version}-arm64.exe', descKey: 'desc_arm64', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-Setup-{version}-arm64.exe' },
-          { file: 'HyperMimic-Legacy-Setup-{version}-x64.exe', descKey: 'desc_win_legacy_x64', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-Legacy-Setup-{version}-x64.exe' },
-          { file: 'HyperMimic-Legacy-Setup-{version}-ia32.exe', descKey: 'desc_win_legacy_ia32', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-Legacy-Setup-{version}-ia32.exe' },
-          { file: 'HyperMimic-MS-Store-{version}-x64.appx', descKey: 'desc_ms_store_x64', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-MS-Store-{version}-x64.appx' },
-          { file: 'HyperMimic-MS-Store-{version}-ia32.appx', descKey: 'desc_ms_store_ia32', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-MS-Store-{version}-ia32.appx' },
-          { file: 'HyperMimic-MS-Store-{version}-arm64.appx', descKey: 'desc_ms_store_arm64', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-MS-Store-{version}-arm64.appx' },
+          { file: 'HyperMimic-Setup-{versionName}-x64.exe', descKey: 'desc_x64', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-Setup-{versionName}-x64.exe' },
+          { file: 'HyperMimic-Setup-{versionName}-ia32.exe', descKey: 'desc_ia32', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-Setup-{versionName}-ia32.exe' },
+          { file: 'HyperMimic-Portable-{versionName}.x64.exe', descKey: 'desc_portable', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-Portable-{versionName}.x64.exe' },
+          { file: 'HyperMimic-Setup-{versionName}-arm64.exe', descKey: 'desc_arm64', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-Setup-{versionName}-arm64.exe' },
+          { file: 'HyperMimic-Legacy-Setup-{versionName}-x64.exe', descKey: 'desc_win_legacy_x64', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-Legacy-Setup-{versionName}-x64.exe' },
+          { file: 'HyperMimic-Legacy-Setup-{versionName}-ia32.exe', descKey: 'desc_win_legacy_ia32', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-Legacy-Setup-{versionName}-ia32.exe' },
+          { file: 'HyperMimic-MS-Store-{versionName}-x64.appx', descKey: 'desc_ms_store_x64', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-MS-Store-{versionName}-x64.appx' },
+          { file: 'HyperMimic-MS-Store-{versionName}-ia32.appx', descKey: 'desc_ms_store_ia32', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-MS-Store-{versionName}-ia32.appx' },
+          { file: 'HyperMimic-MS-Store-{versionName}-arm64.appx', descKey: 'desc_ms_store_arm64', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-MS-Store-{versionName}-arm64.appx' },
         ],
         macos: [
-          { file: 'HyperMimic-Setup-{version}.dmg', descKey: 'desc_dmg', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-Setup-{version}.dmg' },
-          { file: 'HyperMimic-Legacy-10.15-Setup-{version}.dmg', descKey: 'desc_mac_legacy_10_15', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-Legacy-10.15-Setup-{version}.dmg' },
-          { file: 'HyperMimic-Legacy-10.13-10.14-Setup-{version}.dmg', descKey: 'desc_mac_legacy_10_13', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-Legacy-10.13-10.14-Setup-{version}.dmg' },
+          { file: 'HyperMimic-Setup-{versionName}.dmg', descKey: 'desc_dmg', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-Setup-{versionName}.dmg' },
+          { file: 'HyperMimic-Legacy-10.15-Setup-{versionName}.dmg', descKey: 'desc_mac_legacy_10_15', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-Legacy-10.15-Setup-{versionName}.dmg' },
+          { file: 'HyperMimic-Legacy-10.13-10.14-Setup-{versionName}.dmg', descKey: 'desc_mac_legacy_10_13', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-Legacy-10.13-10.14-Setup-{versionName}.dmg' },
         ],
         linux: [
-          { file: 'HyperMimic-linux-x86_64-{version}.AppImage', descKey: 'desc_appimage', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-linux-x86_64-{version}.AppImage' },
-          { file: 'HyperMimic-linux-x64-{version}.tar.gz', descKey: 'desc_targz', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-linux-x64-{version}.tar.gz' },
-          { file: 'HyperMimic-linux-amd64-{version}.deb', descKey: 'desc_deb', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-linux-amd64-{version}.deb' },
-          { file: 'HyperMimic-linux-arm64-{version}.AppImage', descKey: 'desc_linux_arm64', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-linux-arm64-{version}.AppImage' },
-          { file: 'HyperMimic-linux-arm64-{version}.deb', descKey: 'desc_linux_arm64', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-linux-arm64-{version}.deb' },
-          { file: 'HyperMimic-linux-arm64-{version}.tar.gz', descKey: 'desc_linux_arm64', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-linux-arm64-{version}.tar.gz' },
-          { file: 'HyperMimic-linux-armv7l-{version}.AppImage', descKey: 'desc_linux_armv7l', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-linux-armv7l-{version}.AppImage' },
-          { file: 'HyperMimic-linux-armv7l-{version}.deb', descKey: 'desc_linux_armv7l', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-linux-armv7l-{version}.deb' },
-          { file: 'HyperMimic-linux-armv7l-{version}.tar.gz', descKey: 'desc_linux_armv7l', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{version}/HyperMimic-linux-armv7l-{version}.tar.gz' },
+          { file: 'HyperMimic-linux-x86_64-{versionName}.AppImage', descKey: 'desc_appimage', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-linux-x86_64-{versionName}.AppImage' },
+          { file: 'HyperMimic-linux-x64-{versionName}.tar.gz', descKey: 'desc_targz', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-linux-x64-{versionName}.tar.gz' },
+          { file: 'HyperMimic-linux-amd64-{versionName}.deb', descKey: 'desc_deb', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-linux-amd64-{versionName}.deb' },
+          { file: 'HyperMimic-linux-arm64-{versionName}.AppImage', descKey: 'desc_linux_arm64', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-linux-arm64-{versionName}.AppImage' },
+          { file: 'HyperMimic-linux-arm64-{versionName}.deb', descKey: 'desc_linux_arm64', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-linux-arm64-{versionName}.deb' },
+          { file: 'HyperMimic-linux-arm64-{versionName}.tar.gz', descKey: 'desc_linux_arm64', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-linux-arm64-{versionName}.tar.gz' },
+          { file: 'HyperMimic-linux-armv7l-{versionName}.AppImage', descKey: 'desc_linux_armv7l', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-linux-armv7l-{versionName}.AppImage' },
+          { file: 'HyperMimic-linux-armv7l-{versionName}.deb', descKey: 'desc_linux_armv7l', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-linux-armv7l-{versionName}.deb' },
+          { file: 'HyperMimic-linux-armv7l-{versionName}.tar.gz', descKey: 'desc_linux_armv7l', url: 'https://github.com/Hyper-Mimic/desktop/releases/download/v{versionTag}/HyperMimic-linux-armv7l-{versionName}.tar.gz' },
         ]
       };
 
@@ -444,7 +444,8 @@
 
       function renderModal(os) {
         currentOS = os;
-        const version = "1.2.1-beta"; // 默认版本
+        const versionName = "1.2.1-beta";
+        const versionTag = "1.2.1_beta"; 
         currentVersion = version;
         const t = translations[currentLang] || translations['zh-cn'];
         const files = buildFilesForVersion(os, version);
@@ -543,7 +544,7 @@
               html += `
                 <div class="changelog-entry" data-delay="${index * 80}">
                   <div class="version-head">
-                    <span class="version-tag">v${version}</span>
+                    <span class="version-tag">v${versionName}</span>
                     ${date ? `<span class="version-date">${date}</span>` : ''}
                   </div>
                   ${notes.length ? `<ul class="notes-list">${notes.map(n => `<li>${n}</li>`).join('')}</ul>` : '<p style="color:var(--text-muted);font-size:0.95rem;">无更新说明</p>'}
