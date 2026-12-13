@@ -433,22 +433,26 @@
         return (translations[currentLang] && translations[currentLang][key]) || key;
       }
 
-      function buildFilesForVersion(os, version) {
+      function buildFilesForVersion(os, version, versionTag) {
         const templates = downloadFileTemplates[os] || [];
-        return templates.map(item => {
-          const file = item.file.replace(/\{version\}/g, version);
-          const url = item.url.replace(/\{version\}/g, version);
-          return { ...item, file, url };
-        });
+        const tag = versionTag || version;
+        const fill = (s) => s.replace(/\{versionName\}/g, version)
+                             .replace(/\{versionTag\}/g, tag)
+                             .replace(/\{version\}/g, version);
+        return templates.map(item => ({
+          ...item,
+          file: fill(item.file),
+          url: fill(item.url)
+        }));
       }
 
       function renderModal(os) {
         currentOS = os;
         const versionName = "1.2.1-beta";
         const versionTag = "1.2.1_beta"; 
-        currentVersion = version;
+        currentVersion = versionName;
         const t = translations[currentLang] || translations['zh-cn'];
-        const files = buildFilesForVersion(os, version);
+        const files = buildFilesForVersion(os, versionName, versionTag);
 
         let titleKey = os === 'windows' ? 'winModalTitle' : os === 'macos' ? 'macModalTitle' : 'linuxModalTitle';
         modalTitle.textContent = getText(titleKey) || getText('modalTitle');
@@ -544,7 +548,7 @@
               html += `
                 <div class="changelog-entry" data-delay="${index * 80}">
                   <div class="version-head">
-                    <span class="version-tag">v${versionName}</span>
+                    <span class="version-tag">v${version}</span>
                     ${date ? `<span class="version-date">${date}</span>` : ''}
                   </div>
                   ${notes.length ? `<ul class="notes-list">${notes.map(n => `<li>${n}</li>`).join('')}</ul>` : '<p style="color:var(--text-muted);font-size:0.95rem;">无更新说明</p>'}
